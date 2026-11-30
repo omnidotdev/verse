@@ -31,7 +31,7 @@
     "vite-tsconfig-paths": "^6.1.1"
   },
   "dependencies": {
-    "@omnidotdev/garden": "github:omnidotdev/garden-canvas#f82d611aab9373dee6799b6bb14943d6ab4955ef",
+    "@omnidotdev/garden": "github:omnidotdev/garden-canvas#be4bc701a62ddeff56ec9e1cebfba117820e277f",
     "@omnidotdev/providers": "github:omnidotdev/providers#v0.15.0",
     "@tailwindcss/vite": "^4.2.1",
     "@tanstack/react-query": "^5.101.2",

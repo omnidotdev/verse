@@ -142,4 +142,9 @@ describe("buildGarden", () => {
 		const orin = sprouts.find((s) => s.name === "Orin");
 		expect(orin?.logo).toBe("🔮");
 	});
+
+	test("carries the catalog emoji as the icon for a failed logo image", () => {
+		const runa = sprouts.find((s) => s.name === "Runa");
+		expect(runa?.icon).toBe("🏃");
+	});
 });
