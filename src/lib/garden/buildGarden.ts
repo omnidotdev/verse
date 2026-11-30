@@ -34,7 +34,9 @@ const resolveDocsUrl = (docsUrl?: string): string => {
 // emoji until it has one. Garden renders an absolute URL as an <img> (every
 // layout, the 3D scene included, since its nodes are DOM cards rather than
 // WebGL textures) and anything else as a glyph. The vector mark is preferred
-// for crisp scaling; the 128px PNG covers raster-only masters
+// for crisp scaling; the 128px PNG covers raster-only masters. The emoji also
+// rides along as the sprout's `icon`, which Garden shows if the image fails
+// to load
 const productLogo = (p: PublicProduct): string =>
 	p.logo?.svg ?? p.logo?.png["128"] ?? p.icon ?? "";
 
@@ -43,6 +45,7 @@ const sprout = (p: PublicProduct) => ({
 	homepage_url: p.websiteUrl ?? "",
 	description: p.description ?? "",
 	logo: productLogo(p),
+	icon: p.icon ?? "",
 	tagline: p.tagline ?? "",
 	license: p.license ?? "",
 	release_date: p.releaseDate ?? "",
