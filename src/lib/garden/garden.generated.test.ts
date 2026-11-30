@@ -48,4 +48,15 @@ describe("omniGarden", () => {
 			}
 		}
 	});
+
+	test("every product has a logo URL or an emoji fallback", () => {
+		for (const sprout of sprouts) {
+			expect(sprout.logo).toBeTruthy();
+			// A URL must be absolute https, since Garden only renders an absolute
+			// or root-relative value as an image and a bare path would show as text
+			if (sprout.logo?.includes("/")) {
+				expect(sprout.logo).toMatch(/^https:\/\//);
+			}
+		}
+	});
 });

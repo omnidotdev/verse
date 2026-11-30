@@ -30,11 +30,19 @@ const resolveDocsUrl = (docsUrl?: string): string => {
 	return /^https?:\/\//.test(docsUrl) ? docsUrl : `${DOCS_BASE}${docsUrl}`;
 };
 
+// A product's real logo from the catalog logo kit, falling back to its catalog
+// emoji until it has one. Garden renders an absolute URL as an <img> (every
+// layout, the 3D scene included, since its nodes are DOM cards rather than
+// WebGL textures) and anything else as a glyph. The vector mark is preferred
+// for crisp scaling; the 128px PNG covers raster-only masters
+const productLogo = (p: PublicProduct): string =>
+	p.logo?.svg ?? p.logo?.png["128"] ?? p.icon ?? "";
+
 const sprout = (p: PublicProduct) => ({
 	name: p.name,
 	homepage_url: p.websiteUrl ?? "",
 	description: p.description ?? "",
-	logo: p.icon ?? "",
+	logo: productLogo(p),
 	tagline: p.tagline ?? "",
 	license: p.license ?? "",
 	release_date: p.releaseDate ?? "",
