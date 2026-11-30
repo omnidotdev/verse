@@ -2,13 +2,32 @@ import { describe, expect, test } from "bun:test";
 
 import { buildGarden } from "./buildGarden";
 
-import type { PublicCatalog } from "@omnidotdev/providers/catalog";
+import type { ProductLogo, PublicCatalog } from "@omnidotdev/providers/catalog";
 
 /**
  * Guards the catalog -> garden transform. The visibility contract (launched or
  * coming-soon only) and the realm-less META bucket are the parts that have
  * regressed before.
  */
+const ASSETS = "https://catalog-assets.fractalusercontent.com/logos";
+
+const logoKit = (id: string, { svg = true } = {}): ProductLogo => ({
+	version: "abc123",
+	...(svg ? { svg: `${ASSETS}/${id}/abc123/mark.svg` } : {}),
+	png: {
+		"64": `${ASSETS}/${id}/abc123/mark-64.png`,
+		"128": `${ASSETS}/${id}/abc123/mark-128.png`,
+		"256": `${ASSETS}/${id}/abc123/mark-256.png`,
+		"512": `${ASSETS}/${id}/abc123/mark-512.png`,
+	},
+	favicon: `${ASSETS}/${id}/abc123/favicon.ico`,
+	appleTouchIcon: `${ASSETS}/${id}/abc123/apple-touch-icon.png`,
+	pwa: {
+		"192": `${ASSETS}/${id}/abc123/pwa-192.png`,
+		"512": `${ASSETS}/${id}/abc123/pwa-512.png`,
+	},
+});
+
 const sample: PublicCatalog = {
 	realms: [
 		{ slug: "core", name: "Core", icon: "🧱", tagline: "The foundation" },
@@ -17,6 +36,8 @@ const sample: PublicCatalog = {
 		{
 			id: "runa",
 			name: "Runa",
+			icon: "🏃",
+			logo: logoKit("runa"),
 			realm: "core",
 			releaseDate: "2025-12-21",
 			status: "active",
@@ -26,9 +47,21 @@ const sample: PublicCatalog = {
 		{
 			id: "orin",
 			name: "Orin",
+			icon: "🔮",
 			realm: null,
 			status: "coming_soon",
 			docsUrl: "/orin",
+			deploymentMethods: [],
+		},
+		{
+			// Raster-only master: no vector mark in the kit
+			id: "charm",
+			name: "Charm",
+			icon: "🍀",
+			logo: logoKit("charm", { svg: false }),
+			realm: "core",
+			releaseDate: "2026-01-01",
+			status: "active",
 			deploymentMethods: [],
 		},
 		{
@@ -93,5 +126,20 @@ describe("buildGarden", () => {
 			target: "Runa",
 			relations: ["integrates-with"],
 		});
+	});
+
+	test("uses the catalog logo, preferring the vector mark", () => {
+		const runa = sprouts.find((s) => s.name === "Runa");
+		expect(runa?.logo).toBe(`${ASSETS}/runa/abc123/mark.svg`);
+	});
+
+	test("falls back to the 128px PNG for a raster-only logo", () => {
+		const charm = sprouts.find((s) => s.name === "Charm");
+		expect(charm?.logo).toBe(`${ASSETS}/charm/abc123/mark-128.png`);
+	});
+
+	test("falls back to the catalog emoji when a product has no logo", () => {
+		const orin = sprouts.find((s) => s.name === "Orin");
+		expect(orin?.logo).toBe("🔮");
 	});
 });

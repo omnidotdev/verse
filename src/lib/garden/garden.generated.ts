@@ -30,7 +30,7 @@ export const omniGarden = {
           "name": "Thrivestream",
           "homepage_url": "https://thrivestream.live",
           "description": "A live streaming platform for creators: broadcasters go live from a web studio, viewers watch in real time over WebRTC, and stream activity mirrors to and from Threads.",
-          "logo": "📡",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/thrivestream/68673bfc102e/mark.svg",
           "tagline": "Live streaming for creators, with native Threads integration",
           "license": "Proprietary",
           "release_date": "2026-06-05",
@@ -39,6 +39,21 @@ export const omniGarden = {
           "docs_url": "https://docs.thrivestream.live",
           "theme": {
             "primary_color": "#fb3f1c"
+          }
+        },
+        {
+          "name": "Charm",
+          "homepage_url": "https://charm.omni.dev",
+          "description": "A free, open-source, self-hostable all-in-one Discord bot for community management. Charm brings themed welcome and goodbye cards, moderation, automod and anti-raid, reaction roles, leveling, and event logging together behind a polished configuration dashboard, with per-server theming and branding included (never paywalled).",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/charm/21690338175f/mark-128.png",
+          "tagline": "Your community's lucky charm",
+          "license": "Apache-2.0",
+          "release_date": "",
+          "self_hostable": true,
+          "coming_soon": true,
+          "docs_url": "https://docs.omni.dev/products/charm",
+          "theme": {
+            "primary_color": "#936ff3"
           }
         }
       ]
@@ -57,7 +72,7 @@ export const omniGarden = {
           "name": "Garden",
           "homepage_url": "https://garden.omni.dev",
           "description": "A specification, backed by JSON Schema, for modeling ecosystems of products, services, and any other relational collections. A React-based visualization component is provided that enables you to create interactive, hierarchical diagrams of your ecosystem.",
-          "logo": "🌱",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/garden/2e9f6a483744/mark.svg",
           "tagline": "Ecosystem visualization and modeling",
           "license": "Apache-2.0",
           "release_date": "2025-06-20",
@@ -65,14 +80,14 @@ export const omniGarden = {
           "coming_soon": false,
           "docs_url": "https://docs.omni.dev/products/garden",
           "theme": {
-            "primary_color": "#3d8f5b"
+            "primary_color": "#86c440"
           }
         },
         {
           "name": "life.json",
           "homepage_url": "https://life.omni.dev",
           "description": "A portable digital identity specification that allows you to own and control your personal data across platforms and services.",
-          "logo": "🧬",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/life-json/5740a0ea50e9/mark.svg",
           "tagline": "Portable digital identity specification",
           "license": "Apache-2.0",
           "release_date": "2026-02-06",
@@ -86,8 +101,8 @@ export const omniGarden = {
         {
           "name": "persona.json",
           "homepage_url": "https://persona.omni.dev",
-          "description": "A portable digital identity specification for non-humans—AI assistants, brands, bots, mascots, and other non-human identities. Complements life.json (human identity) with non-human identity.",
-          "logo": "🎭",
+          "description": "A portable digital identity specification for non-humans: AI assistants, brands, bots, mascots, and other non-human identities. Complements life.json (human identity) with non-human identity.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/persona-json/f4b776cee434/mark.svg",
           "tagline": "Portable non-human identity specification",
           "license": "Apache-2.0",
           "release_date": "2026-02-06",
@@ -114,7 +129,7 @@ export const omniGarden = {
           "name": "RDK",
           "homepage_url": "",
           "description": "A React-first framework for building web-based XR experiences, from AR to VR, orchestrated through one unified API powered by Three.js and react-three-fiber.",
-          "logo": "⊗",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/rdk/0d7c00bda391/mark.svg",
           "tagline": "React-first XR development kit",
           "license": "Apache-2.0",
           "release_date": "2025-10-31",
@@ -122,7 +137,7 @@ export const omniGarden = {
           "coming_soon": false,
           "docs_url": "https://docs.omni.dev/products/rdk",
           "theme": {
-            "primary_color": "#00bdbf"
+            "primary_color": "#5da5ff"
           }
         }
       ]
@@ -138,10 +153,25 @@ export const omniGarden = {
       ],
       "sprouts": [
         {
+          "name": "Manifold",
+          "homepage_url": "https://manifold.omni.dev",
+          "description": "A comprehensive registry for schemas, containers, and other artifacts that centralizes storage, versioning, and distribution of development assets across your organization.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/manifold/f2e51a7f3fdd/mark.svg",
+          "tagline": "Where artifacts find their topology",
+          "license": "Apache-2.0",
+          "release_date": "2026-11-04",
+          "self_hostable": true,
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/manifold",
+          "theme": {
+            "primary_color": "#2580ff"
+          }
+        },
+        {
           "name": "Eden",
           "homepage_url": "https://eden.omni.dev",
           "description": "A Rust-powered CLI tool designed for developer onboarding that verifies required dependencies and configurations are properly installed before development begins.",
-          "logo": "🌿",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/eden/ba0666cde0de/mark.svg",
           "tagline": "In the beginning, there were dependencies",
           "license": "Apache-2.0",
           "release_date": "2026-01-01",
@@ -153,10 +183,25 @@ export const omniGarden = {
           }
         },
         {
+          "name": "ODK",
+          "homepage_url": "https://odk.omni.dev",
+          "description": "A powerful toolkit that addresses the complexity of API and SDK generation and maintenance by taking a single manifest and generating various artifacts from it.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/odk/2cf2970c961b/mark.svg",
+          "tagline": "Model once, emit everywhere",
+          "license": "Apache-2.0",
+          "release_date": "2026-11-08",
+          "self_hostable": false,
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/odk",
+          "theme": {
+            "primary_color": "#02cac5"
+          }
+        },
+        {
           "name": "Omni Terminal",
           "homepage_url": "https://terminal.omni.dev",
           "description": "A GPU-accelerated terminal emulator built with Rust and WebGPU, designed to run everywhere.",
-          "logo": "⎉",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/omni-terminal/5a69a3313d56/mark.svg",
           "tagline": "Your aperture to the universe",
           "license": "Apache-2.0",
           "release_date": "2026-02-27",
@@ -171,7 +216,7 @@ export const omniGarden = {
           "name": "Arbor",
           "homepage_url": "https://arbor.omni.dev",
           "description": "An open-source code forge with a focus on social collaboration: host Git repositories, review and discuss changes together, and see how everything connects across repos in a live graph.",
-          "logo": "🌲",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/arbor/ee6cba67fa46/mark.svg",
           "tagline": "Where code grows together",
           "license": "Apache-2.0",
           "release_date": "",
@@ -183,10 +228,40 @@ export const omniGarden = {
           }
         },
         {
+          "name": "Harmony",
+          "homepage_url": "https://harmony.omni.dev",
+          "description": "A templating and syncing engine that points to a source of truth (e.g. remote git repo, local file) and syncs with a local copy. It solves the problem of syncing project files from a source of truth, even after diverging from their initial state. Supported by a templating engine (currently Tera).",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/harmony/cf0024a9e687/mark.svg",
+          "tagline": "Intelligent file syncing",
+          "license": "Apache-2.0",
+          "release_date": "",
+          "self_hostable": false,
+          "coming_soon": true,
+          "docs_url": "https://docs.omni.dev/products/harmony",
+          "theme": {
+            "primary_color": "#9333ea"
+          }
+        },
+        {
+          "name": "Taproot",
+          "homepage_url": "https://taproot.omni.dev",
+          "description": "A pure Rust library and server that auto-generates a full GraphQL API from a PostgreSQL database. Introspects tables, columns, relationships, and enums at startup and serves a dynamic, queryable schema with zero codegen.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/taproot/8d19db4ce0ce/mark.svg",
+          "tagline": "The most direct path from Postgres to GraphQL",
+          "license": "Apache-2.0",
+          "release_date": "2026-11-03",
+          "self_hostable": false,
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/taproot",
+          "theme": {
+            "primary_color": "#e8820c"
+          }
+        },
+        {
           "name": "Omni CLI",
           "homepage_url": "https://cli.omni.dev",
           "description": "Command-line interface for interacting with all Omni tools and services.",
-          "logo": "⏣",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/omni-cli/78401a32e640/mark.svg",
           "tagline": "Your conduit to the universe",
           "license": "Apache-2.0",
           "release_date": "2026-01-27",
@@ -200,14 +275,17 @@ export const omniGarden = {
         {
           "name": "Nectar",
           "homepage_url": "https://nectar.omni.dev",
-          "description": "A free and open-source database visualization and management tool. Browse, query, and edit your data with a modern interface—like Drizzle Studio, but FOSS. Supports PostgreSQL, MySQL, SQLite, and more.",
-          "logo": "🍯",
+          "description": "A free and open-source database visualization and management tool. Browse, query, and edit your data with a modern interface. Supports PostgreSQL, MySQL, SQLite, and more.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/nectar/bb91ff58a78e/mark.svg",
           "tagline": "Where data flows like honey",
           "license": "Apache-2.0",
           "release_date": "",
           "self_hostable": false,
           "coming_soon": true,
-          "docs_url": "https://docs.omni.dev/products/nectar"
+          "docs_url": "https://docs.omni.dev/products/nectar",
+          "theme": {
+            "primary_color": "#fe9900"
+          }
         }
       ]
     },
@@ -224,8 +302,8 @@ export const omniGarden = {
         {
           "name": "Aspen",
           "homepage_url": "https://aspen.omni.dev",
-          "description": "A web-native, open-source 3D game engine: build a game in your browser and ship it as an instant, click-to-play link.",
-          "logo": "🎮",
+          "description": "An open-source 3D game engine: build in a native desktop studio or right in your browser, and ship the same game to web, desktop, and mobile as instant, click-to-play links.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/aspen/819b455a2fe4/mark.svg",
           "tagline": "A game engine in a browser tab",
           "license": "Apache-2.0",
           "release_date": "",
@@ -252,7 +330,7 @@ export const omniGarden = {
           "name": "Sigil",
           "homepage_url": "https://sigil.omni.dev",
           "description": "A unified collection of design tokens, components, and utilities for building accessible, consistent, and beautiful user interfaces across the Omni product ecosystem.",
-          "logo": "🖌️",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/sigil/a19765c1b1f5/mark.svg",
           "tagline": "Omni's unified design system",
           "license": "Apache-2.0",
           "release_date": "2023-10-30",
@@ -267,7 +345,7 @@ export const omniGarden = {
           "name": "Thornberry",
           "homepage_url": "https://thornberry.omni.dev",
           "description": "An extension of the Sigil design system that integrates Tailwind CSS and shadcn components, providing a comprehensive UI toolkit for rapid application development.",
-          "logo": "🍓",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/thornberry/89073ef8921a/mark.svg",
           "tagline": "Sigil extension with Tailwind and shadcn",
           "license": "Apache-2.0",
           "release_date": "2026-07-06",
@@ -282,7 +360,7 @@ export const omniGarden = {
           "name": "Zenpetal",
           "homepage_url": "https://zenpetal.omni.dev",
           "description": "The canonical reference implementation of the Sigil design system in Panda CSS, providing React components with CSS-in-JS styling.",
-          "logo": "🌺",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/zenpetal/8fcf9aea4cb8/mark.svg",
           "tagline": "Sigil reference implementation in Panda CSS",
           "license": "Apache-2.0",
           "release_date": "2023-10-30",
@@ -306,10 +384,40 @@ export const omniGarden = {
       ],
       "sprouts": [
         {
+          "name": "Mantle",
+          "homepage_url": "https://mantle.omni.dev",
+          "description": "Business operations suite for relationship management (CRM), quotes and contracts, invoicing, and inventory.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/mantle/d749963f9c63/mark.svg",
+          "tagline": "Forged under pressure",
+          "license": "Apache-2.0",
+          "release_date": "2026-11-24",
+          "self_hostable": true,
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/mantle",
+          "theme": {
+            "primary_color": "#ce4714"
+          }
+        },
+        {
+          "name": "Prism",
+          "homepage_url": "https://prism.omni.dev",
+          "description": "First-party, privacy-first product analytics: cookieless pageviews and events materialized into fast daily rollups.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/prism/314913bb2346/mark.svg",
+          "tagline": "Raw events refracted into a spectrum of insight",
+          "license": "Apache-2.0",
+          "release_date": "",
+          "self_hostable": true,
+          "coming_soon": true,
+          "docs_url": "https://docs.omni.dev/products/prism",
+          "theme": {
+            "primary_color": "#a579e8"
+          }
+        },
+        {
           "name": "Runa",
           "homepage_url": "https://runa.omni.dev",
           "description": "A streamlined project management tool with agile workflows such as kanban.",
-          "logo": "🌙",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/runa/4f8c98077399/mark.svg",
           "tagline": "Lunar plans, stellar execution",
           "license": "Apache-2.0",
           "release_date": "2025-12-21",
@@ -324,34 +432,37 @@ export const omniGarden = {
           "name": "Crystal",
           "homepage_url": "https://crystal.omni.dev",
           "description": "A funding platform for creators, with memberships, tips, donations, and funding goals. One flat platform fee, and no fee for nonprofits and open-source projects, so more of every contribution reaches the creator.",
-          "logo": "💎",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/crystal/cc3e4213cfa9/mark.svg",
           "tagline": "Crystal-clear creator funding",
           "license": "Proprietary",
-          "release_date": "",
+          "release_date": "2026-11-17",
           "self_hostable": false,
-          "coming_soon": true,
+          "coming_soon": false,
           "docs_url": "https://docs.omni.dev/products/crystal",
           "theme": {
-            "primary_color": "#7370fa"
+            "primary_color": "#06A6A5"
           }
         },
         {
           "name": "Halo",
           "homepage_url": "https://halo.omni.dev",
           "description": "A commerce and CMS platform built for creators. Sell physical and digital products, model custom content types, and publish pages and posts, all under your own brand.",
-          "logo": "😇",
-          "tagline": "Modular ecommerce",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/halo/c23370885f29/mark.svg",
+          "tagline": "Illuminated commerce",
           "license": "Proprietary",
-          "release_date": "",
+          "release_date": "2026-11-12",
           "self_hostable": false,
-          "coming_soon": true,
-          "docs_url": "https://docs.omni.dev/products/halo"
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/halo",
+          "theme": {
+            "primary_color": "#6b7280"
+          }
         },
         {
           "name": "Backfeed",
           "homepage_url": "https://backfeed.omni.dev",
           "description": "A user feedback reporting platform that aggregates user data for your products, services, and experiences, providing a centralized location to iterate on your projects with user-driven insights.",
-          "logo": "📣",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/backfeed/d457079c5d39/mark.svg",
           "tagline": "Streamlined user feedback",
           "license": "Apache-2.0",
           "release_date": "2025-05-06",
@@ -360,6 +471,48 @@ export const omniGarden = {
           "docs_url": "https://docs.omni.dev/products/backfeed",
           "theme": {
             "primary_color": "#ff6347"
+          }
+        }
+      ]
+    },
+    {
+      "name": "FABRIC",
+      "description": "Content creation and knowledge work - Tools for content creation, design, and knowledge work. Everything creators need to build, design, and share their ideas.",
+      "icon": "🎨",
+      "supergardens": [
+        {
+          "name": "Omniverse"
+        }
+      ],
+      "sprouts": [
+        {
+          "name": "Keystone",
+          "homepage_url": "https://keystone.omni.dev",
+          "description": "An AI website builder. Describe a site and Keystone builds it, shows a live preview you refine turn by turn, and hosts it on Fractal in your own workspace. Drop in live store, blog, and support blocks from across the Omni ecosystem, with brand kits (your colors, fonts, and components from Aura) on the way.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/keystone/1df653e010b0/mark.svg",
+          "tagline": "Describe a website. Get one that ships.",
+          "license": "Proprietary",
+          "release_date": "",
+          "self_hostable": false,
+          "coming_soon": true,
+          "docs_url": "https://docs.omni.dev/products/keystone",
+          "theme": {
+            "primary_color": "#b0781c"
+          }
+        },
+        {
+          "name": "Facet",
+          "homepage_url": "https://facet.omni.dev",
+          "description": "Code-first parametric CAD. Model parts in real code (a programmatic, script-based approach with a proper language), evaluate them with a solid-geometry kernel, preview in 3D, and export print-ready meshes - all in the browser, with a Rust/WASM kernel under the hood.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/facet/b4b9be2fc88c/mark.svg",
+          "tagline": "Write code. Get geometry.",
+          "license": "Apache-2.0",
+          "release_date": "2026-09-22",
+          "self_hostable": true,
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/facet",
+          "theme": {
+            "primary_color": "#DD6E33"
           }
         }
       ]
@@ -375,10 +528,25 @@ export const omniGarden = {
       ],
       "sprouts": [
         {
+          "name": "Run",
+          "homepage_url": "https://run.omni.dev",
+          "description": "A CLI to self-host any app on your own machine, Omni products and third-party apps alike, with one command: automatic TLS, a reverse proxy, secrets, and health checks.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/run/f262baceea1a/mark.svg",
+          "tagline": "Self-hosting made simple",
+          "license": "Apache-2.0",
+          "release_date": "2026-10-31",
+          "self_hostable": false,
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/run",
+          "theme": {
+            "primary_color": "#00bb73"
+          }
+        },
+        {
           "name": "Fractal",
           "homepage_url": "https://fractal.omni.dev",
           "description": "The easiest way to take an app, website, or database to production. Connect a repository and Fractal builds, ships, and scales it automatically, with autoscaling and scale-to-zero so you only pay for what you use.",
-          "logo": "🔷",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/fractal/7c64c363704e/mark.svg",
           "tagline": "The geometry of deployment",
           "license": "Proprietary",
           "release_date": "2026-08-17",
@@ -393,19 +561,37 @@ export const omniGarden = {
           "name": "Herald",
           "homepage_url": "https://herald.omni.dev",
           "description": "A transactional and marketing email platform. Sends receipts, notifications, auth emails, and broadcasts from managed, warmed shared IP pools with automatic deliverability, suppression, and reputation management, natively wired into the Omni event and workflow stack. Available as a fully managed service.",
-          "logo": "🕊️",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/herald/443d6811113b/mark.svg",
           "tagline": "Always in flight",
           "license": "Proprietary",
           "release_date": "2026-09-18",
           "self_hostable": false,
           "coming_soon": false,
-          "docs_url": "https://docs.omni.dev/products/herald"
+          "docs_url": "https://docs.omni.dev/products/herald",
+          "theme": {
+            "primary_color": "#4f9d9a"
+          }
+        },
+        {
+          "name": "Lattice",
+          "homepage_url": "https://lattice.omni.dev",
+          "description": "A comprehensive omnigraph toolkit for managing and connecting various API services under a unified framework, addressing the challenges of API service sprawl.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/lattice/168a69450530/mark.svg",
+          "tagline": "APIs unified, Omnigraph ignited",
+          "license": "Apache-2.0",
+          "release_date": "2026-11-08",
+          "self_hostable": true,
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/lattice",
+          "theme": {
+            "primary_color": "#65a30d"
+          }
         },
         {
           "name": "Synapse",
           "homepage_url": "https://synapse.omni.dev",
           "description": "An AI router that aggregates MCP servers and LLM providers behind a single endpoint, providing intelligent request routing, tool discovery, and enterprise-grade governance for AI infrastructure.",
-          "logo": "🧠",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/synapse/96bbfda84397/mark.svg",
           "tagline": "Orchestrated intelligence",
           "license": "Apache-2.0",
           "release_date": "2026-09-20",
@@ -420,7 +606,7 @@ export const omniGarden = {
           "name": "Vortex",
           "homepage_url": "https://vortex.omni.dev",
           "description": "A powerful workflow builder and manager designed specifically for automating disparate workflows in the decentralized web, combining visual simplicity with robust API capabilities and pluggable execution backends.",
-          "logo": "🌪️",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/vortex/fc4f5bcb04c9/mark.svg",
           "tagline": "Spin the web of automation",
           "license": "Apache-2.0",
           "release_date": "2026-09-20",
@@ -428,14 +614,29 @@ export const omniGarden = {
           "coming_soon": false,
           "docs_url": "https://docs.omni.dev/products/vortex",
           "theme": {
-            "primary_color": "#795bbf"
+            "primary_color": "#a11fac"
+          }
+        },
+        {
+          "name": "Kiln",
+          "homepage_url": "https://kiln.omni.dev",
+          "description": "A container image builder with automatic language detection and optimized image generation. Supports 14+ languages with fast, cached builds. Powers Fractal's build pipeline.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/kiln/913d5c93cab6/mark.svg",
+          "tagline": "Source code, fired into containers",
+          "license": "Apache-2.0",
+          "release_date": "2026-09-25",
+          "self_hostable": false,
+          "coming_soon": false,
+          "docs_url": "https://docs.omni.dev/products/kiln",
+          "theme": {
+            "primary_color": "#f88034"
           }
         },
         {
           "name": "Beacon",
           "homepage_url": "https://beacon.omni.dev",
-          "description": "An always-on AI assistant runtime that connects to every channel — voice, Discord, Telegram, Slack, and more. Beacon is the substrate that powers Orin: it routes through Synapse for LLM orchestration, manages persistent memory, executes skills and tools, and transparently dispatches to the Omni ecosystem. Deploy a single binary and your assistant is everywhere.",
-          "logo": "🗼",
+          "description": "An always-on AI assistant runtime that connects to every channel: voice, Discord, Telegram, Slack, and more. Beacon is the substrate that powers Orin: it routes through Synapse for LLM orchestration, manages persistent memory, executes skills and tools, and transparently dispatches to the Omni ecosystem. Deploy a single binary and your assistant is everywhere.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/beacon/8e03d0763671/mark.svg",
           "tagline": "Your AI's home frequency",
           "license": "Apache-2.0",
           "release_date": "2026-02-09",
@@ -462,7 +663,7 @@ export const omniGarden = {
           "name": "Orin",
           "homepage_url": "https://orin.omni.dev",
           "description": "Orin is Omni's friendly otter mascot and AI assistant with voice capabilities, specializing in knowledge about the Omni ecosystem. Powered by Beacon.",
-          "logo": "🦦",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/orin/a1b9de180503/mark.svg",
           "tagline": "Otterly intelligent",
           "license": "Apache-2.0",
           "release_date": "",
@@ -472,11 +673,35 @@ export const omniGarden = {
           "theme": {
             "primary_color": "#f4c86a"
           }
+        },
+        {
+          "name": "Sift",
+          "homepage_url": "https://sift.omni.dev",
+          "description": "Sift is a local-first file explorer with on-device AI search. Find your photos, videos, documents, and PDFs by meaning, right on your machine, with nothing leaving your device.",
+          "logo": "https://catalog-assets.fractalusercontent.com/logos/sift/37b803e82699/mark.svg",
+          "tagline": "Find anything, on your machine",
+          "license": "Apache-2.0",
+          "release_date": "",
+          "self_hostable": false,
+          "coming_soon": true,
+          "docs_url": "https://docs.omni.dev/products/sift",
+          "theme": {
+            "primary_color": "#0891b2"
+          }
         }
       ]
     }
   ],
   "edges": [
+    {
+      "source": "Keystone",
+      "target": "Crystal",
+      "relations": [
+        "embeds"
+      ],
+      "description": "Generated Keystone sites embed live ecosystem blocks brokered at publish: Halo buy, Crystal support, and Herald email capture.",
+      "status": "implemented"
+    },
     {
       "source": "Beacon",
       "target": "life.json",
@@ -488,6 +713,33 @@ export const omniGarden = {
       "status": "planned"
     },
     {
+      "source": "Lattice",
+      "target": "Backfeed",
+      "relations": [
+        "federated-with"
+      ],
+      "description": "Lattice provides federated GraphQL composition across Omni products. Each product exposes a subgraph that Lattice composes into a unified supergraph.",
+      "status": "planned"
+    },
+    {
+      "source": "Mantle",
+      "target": "Beacon",
+      "relations": [
+        "provisions"
+      ],
+      "description": "Mantle's bootstrap flow provisions Beacon analytics on newly deployed properties. Automatically wires up tracking for landing pages and web presence created during company formation.",
+      "status": "planned"
+    },
+    {
+      "source": "Keystone",
+      "target": "Synapse",
+      "relations": [
+        "consumes"
+      ],
+      "description": "Keystone routes all AI generation through Synapse, Omni's AI gateway, so provider keys, rate limits, and spend stay managed centrally.",
+      "status": "implemented"
+    },
+    {
       "source": "Orin",
       "target": "persona.json",
       "relations": [
@@ -495,6 +747,15 @@ export const omniGarden = {
       ],
       "description": "Orin is defined as an instance of the persona.json specification. The orin.json file follows the persona.json v1 schema.",
       "status": "implemented"
+    },
+    {
+      "source": "ODK",
+      "target": "Manifold",
+      "relations": [
+        "produces"
+      ],
+      "description": "ODK publishes generated schemas, SDKs, and API artifacts to Manifold as versioned packages. Manifold is the central registry for all ODK outputs.",
+      "status": "planned"
     },
     {
       "source": "Runa",
@@ -551,6 +812,24 @@ export const omniGarden = {
       "status": "implemented"
     },
     {
+      "source": "Charm",
+      "target": "Vortex",
+      "relations": [
+        "produces"
+      ],
+      "description": "Charm emits CloudEvents (source omni.charm, types charm.<entity>.<action>) through Vortex for moderation, membership, and configuration changes, consumed by Beacon for AI features and by other Omni services.",
+      "status": "planned"
+    },
+    {
+      "source": "Keystone",
+      "target": "Fractal",
+      "relations": [
+        "deployed-by"
+      ],
+      "description": "Keystone runs on Fractal and publishes generated sites as Fractal-hosted static sites.",
+      "status": "implemented"
+    },
+    {
       "source": "Omni CLI",
       "target": "Synapse",
       "relations": [
@@ -567,6 +846,15 @@ export const omniGarden = {
       ],
       "description": "All Omni consumer products use Sigil design system for consistent UI. Implemented via Zenpetal (Panda CSS) or Thornberry (Tailwind).",
       "status": "implemented"
+    },
+    {
+      "source": "Fractal",
+      "target": "Manifold",
+      "relations": [
+        "consumes"
+      ],
+      "description": "Fractal pulls container images from Manifold's container registry for deployment. Image digests are verified for supply chain integrity.",
+      "status": "planned"
     },
     {
       "source": "Halo",
@@ -597,6 +885,15 @@ export const omniGarden = {
       "status": "planned"
     },
     {
+      "source": "Lattice",
+      "target": "Manifold",
+      "relations": [
+        "consumes"
+      ],
+      "description": "Lattice pulls subgraph schemas from Manifold's registry for federation composition. Schema versions are pinned and validated before composition.",
+      "status": "planned"
+    },
+    {
       "source": "Beacon",
       "target": "Omni CLI",
       "relations": [
@@ -616,12 +913,57 @@ export const omniGarden = {
       "status": "implemented"
     },
     {
+      "source": "Halo",
+      "target": "Mantle",
+      "relations": [
+        "produces"
+      ],
+      "description": "Halo generates invoices for orders via Mantle. B2B orders, subscriptions, and custom quotes flow to Mantle's invoicing capabilities.",
+      "status": "planned"
+    },
+    {
+      "source": "Lattice",
+      "target": "Runa",
+      "relations": [
+        "federated-with"
+      ],
+      "description": "Lattice provides federated GraphQL composition across Omni products. Each product exposes a subgraph that Lattice composes into a unified supergraph.",
+      "status": "planned"
+    },
+    {
+      "source": "Charm",
+      "target": "Beacon",
+      "relations": [
+        "delegates-to"
+      ],
+      "description": "Charm delegates its optional AI layer to Beacon: natural-language automod authoring, AI moderation triage, and the in-server Orin persona. Charm owns the moderation and utility engine; Beacon owns the conversational persona. The two coordinate over CloudEvents via Vortex rather than sharing a Discord connection.",
+      "status": "planned"
+    },
+    {
+      "source": "ODK",
+      "target": "Lattice",
+      "relations": [
+        "produces"
+      ],
+      "description": "ODK generates GraphQL schemas and client SDKs that are consumed by Lattice federation. Single source of truth for API contracts.",
+      "status": "planned"
+    },
+    {
       "source": "Beacon",
       "target": "persona.json",
       "relations": [
         "reads-from"
       ],
       "description": "Beacon loads persona definitions following the persona.json specification. Personas define non-human identity including voice configuration, personality, branding, and capabilities.",
+      "status": "implemented"
+    },
+    {
+      "source": "Keystone",
+      "target": "Arbor",
+      "relations": [
+        "links-to"
+      ],
+      "description": "Keystone sites showcase an Arbor repository via a link-out card for developer and open-source portfolios.",
       "status": "implemented"
     },
     {
@@ -634,12 +976,68 @@ export const omniGarden = {
       "status": "implemented"
     },
     {
+      "source": "Keystone",
+      "target": "Halo",
+      "relations": [
+        "embeds"
+      ],
+      "description": "Generated Keystone sites embed live ecosystem blocks brokered at publish: Halo buy, Crystal support, and Herald email capture.",
+      "status": "implemented"
+    },
+    {
+      "source": "Keystone",
+      "target": "Herald",
+      "relations": [
+        "embeds"
+      ],
+      "description": "Generated Keystone sites embed live ecosystem blocks brokered at publish: Halo buy, Crystal support, and Herald email capture.",
+      "status": "implemented"
+    },
+    {
+      "source": "Mantle",
+      "target": "Runa",
+      "relations": [
+        "integrates",
+        "syncs-with"
+      ],
+      "description": "Mantle integrates Runa for project management within business operations. Operational tasks, milestones, and resource allocation sync between Mantle and Runa. Bootstrap flow provisions starter project boards and onboarding tasks.",
+      "status": "planned"
+    },
+    {
       "source": "Crystal",
       "target": "Arbor",
       "relations": [
         "integrates"
       ],
       "description": "Crystal integrates with Arbor for repository-native funding. Issue and PR bounties are created in Crystal and linked to Arbor repository items.",
+      "status": "planned"
+    },
+    {
+      "source": "Run",
+      "target": "Fractal",
+      "relations": [
+        "integrates"
+      ],
+      "description": "Run uses Fractal's container orchestration for self-hosted Omni deployments. Run CLI provisions a local Fractal instance to manage product containers.",
+      "status": "planned"
+    },
+    {
+      "source": "Halo",
+      "target": "Mantle",
+      "relations": [
+        "integrates",
+        "syncs-with"
+      ],
+      "description": "Halo ecommerce syncs with Mantle for stock management. Real-time inventory levels, automated reordering, and multi-location support.",
+      "status": "planned"
+    },
+    {
+      "source": "Lattice",
+      "target": "Crystal",
+      "relations": [
+        "federated-with"
+      ],
+      "description": "Lattice provides federated GraphQL composition across Omni products. Each product exposes a subgraph that Lattice composes into a unified supergraph.",
       "status": "planned"
     }
   ]
