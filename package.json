@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@omnidotdev/garden": "github:omnidotdev/garden-canvas#be4bc701a62ddeff56ec9e1cebfba117820e277f",
-    "@omnidotdev/providers": "github:omnidotdev/providers#v0.15.0",
+    "@omnidotdev/providers": "github:omnidotdev/providers#v0.25.1",
     "@tailwindcss/vite": "^4.2.1",
     "@tanstack/react-query": "^5.101.2",
     "@tanstack/react-router": "^1.166.3",
